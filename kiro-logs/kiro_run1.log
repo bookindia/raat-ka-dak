@@ -1,0 +1,33 @@
+Warning: Kiro CLI is running as root. Tools and commands can create root-owned files or change permissions. Restart without sudo unless elevated access is intentional.
+Hide this warning: kiro-cli settings app.warnOnElevatedPrivileges false
+[tool] Creating task list: Create Kiro configuration and spec files for "Raat Ka Dak...
+[tool] status: Completed
+All 8 files can be created in parallel.
+[tool] Creating requirements.md
+[tool] status: Completed
+[tool] Creating design.md
+[tool] status: Completed
+[tool] Creating tasks.md
+[tool] status: Completed
+[tool] Creating product.md
+[tool] status: Completed
+[tool] Creating tech.md
+[tool] status: Completed
+[tool] Creating structure.md
+[tool] status: Completed
+[tool] Creating validate-listings.kiro.hook
+[tool] status: Completed
+[tool] Creating a11y-check.kiro.hook
+[tool] status: Completed
+[tool] Completing #1, #2, #3, #4, #5, #6, #7, #8
+[tool] status: Completed
+All 8 files created:
+
+- `.kiro/specs/raat-ka-dak/requirements.md` — 8 numbered EARS-style requirements (REQ-1 listings data through REQ-8 Story of the Dak), each with concrete acceptance criteria.
+- `.kiro/specs/raat-ka-dak/design.md` — Architecture diagram, full JSON schema with validation rules, component table, file layout tree, and 12 property-based correctness properties (P1–P12).
+- `.kiro/specs/raat-ka-dak/tasks.md` — 12 checkbox tasks (TASK-01 scaffold → TASK-12 a11y audit), each referencing its requirement numbers.
+- `.kiro/steering/product.md` — `inclusion: always` front-matter; product purpose, audience, value proposition, brand voice, contact.
+- `.kiro/steering/tech.md` — `inclusion: always` front-matter; stack constraints, preferred patterns, accessibility non-negotiables, testing rules, image rules.
+- `.kiro/steering/structure.md` — `inclusion: always` front-matter; repo layout tree, single-file rules, naming conventions.
+- `.kiro/hooks/validate-listings.kiro.hook` — `fileEdited` on `data/listings.json`; prompt checks all 12 schema rules (required fields, uniqueness, type enums, lat/lng bounds, URL prefix, license values, 6-state coverage).
+- `.kiro/hooks/a11y-check.kiro.hook` — `fileEdited` on `css/styles.css` and `index.html`; prompt checks contrast ratios, focus-visible presence, `prefers-reduced-motion` coverage, ARIA attributes, and skip-link.

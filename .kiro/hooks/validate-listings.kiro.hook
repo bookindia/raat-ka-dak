@@ -1,0 +1,13 @@
+{
+  "name": "validate-listings",
+  "description": "Validates data/listings.json against the schema defined in .kiro/specs/raat-ka-dak/design.md whenever the file is saved.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["data/listings.json"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "The file data/listings.json has just been edited. Validate every listing object against the schema defined in .kiro/specs/raat-ka-dak/design.md and report all problems.\n\nCheck each of the following for every object in the array:\n1. All required fields are present and non-empty: id, name, state, town, era, type, fear_level, folklore, travel_tips, lat, lng, google_maps_url, image.file, image.alt, image.credit, image.license, image.license_detail, image.source_url, booking_note.\n2. id values are unique across all 12 listings.\n3. type is exactly one of: dak_bungalow, circuit_house, forest_rest_house.\n4. fear_level is an integer between 1 and 5 inclusive.\n5. era is a non-empty string — it must NOT be an integer or null. Many buildings have no verified build date; never invent one.\n6. lat is a number between 8.0 and 37.5 inclusive (India bounding box).\n7. lng is a number between 68.0 and 97.5 inclusive (India bounding box).\n8. google_maps_url starts with https://www.google.com/maps/ (the search URL pattern https://www.google.com/maps/search/?api=1&query=... is acceptable).\n9. image.license is exactly one of: public-domain, CC-BY, CC-BY-SA, CC0.\n10. image.license_detail is a non-empty string (e.g. 'CC BY 4.0', 'Public domain').\n11. The array contains exactly 12 listings.\n12. No two listings share the same lat and lng values.\n13. At least 6 distinct Indian states are represented across the listings.\n\nFor each violation found, report: listing id (or array index if id is missing), field name, the invalid value, and the rule it breaks. If all checks pass, respond with: 'All 12 listings pass schema validation.'"
+  }
+}

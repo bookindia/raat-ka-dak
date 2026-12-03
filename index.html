@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raat Ka Dak — discover India's forgotten dak bungalows, circuit houses and forest rest houses. 12 curated heritage stays with folklore, history and no-booking-fee enquiry.">
+  <title>Raat Ka Dak — Night Mail Heritage Stays</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%2790%27 font-size=%2790%27%3E%F0%9F%AA%94%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Skip navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Cursor lantern overlay (JS-driven, non-touch only) -->
+  <div id="lantern-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HEADER / HERO
+  ═══════════════════════════════════════════════════════════ -->
+  <header class="site-header" role="banner">
+    <div id="fog" aria-hidden="true"></div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="site-nav__brand" href="#main" aria-label="Raat Ka Dak home">
+        <span aria-hidden="true">🪔</span> Raat Ka Dak
+      </a>
+      <ul class="site-nav__links" role="list">
+        <li><a href="#listings">Listings</a></li>
+        <li><a href="#story">The Dak</a></li>
+        <li><a href="#enquiry">Enquire</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero">
+      <h1 class="hero__title">Night Mail</h1>
+      <p class="hero__subtitle">India's forgotten rest houses, resurrected</p>
+      <p class="hero__tagline">12 real dak bungalows, circuit houses &amp; forest lodges, each with a story to tell. Two are historic photographs, so check present status before you travel.</p>
+      <a class="btn btn--primary hero__cta" href="#listings">Browse Haunted Stays</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MAIN
+  ═══════════════════════════════════════════════════════════ -->
+  <main id="main">
+
+    <!-- ── FILTER BAR ── -->
+    <section class="filter-section" aria-label="Filter listings">
+      <div class="filter-bar">
+        <div class="filter-bar__group">
+          <label class="filter-bar__label" for="filter-state">State</label>
+          <select id="filter-state" class="filter-bar__select" aria-label="Filter by state">
+            <option value="">All states</option>
+          </select>
+        </div>
+
+        <div class="filter-bar__group">
+          <label class="filter-bar__label" for="filter-type">Type</label>
+          <select id="filter-type" class="filter-bar__select" aria-label="Filter by property type">
+            <option value="">All types</option>
+            <option value="dak_bungalow">Dak Bungalow</option>
+            <option value="circuit_house">Circuit House</option>
+            <option value="forest_rest_house">Forest Rest House</option>
+          </select>
+        </div>
+
+        <div class="filter-bar__group filter-bar__group--slider">
+          <label class="filter-bar__label" for="filter-fear">
+            Max fear level: <span id="fear-display" aria-hidden="true">💀💀💀💀💀</span>
+          </label>
+          <input
+            type="range"
+            id="filter-fear"
+            class="filter-bar__slider"
+            min="1"
+            max="5"
+            value="5"
+            aria-label="Maximum fear level"
+            aria-valuemin="1"
+            aria-valuemax="5"
+            aria-valuenow="5"
+          >
+          <span class="filter-bar__slider-labels" aria-hidden="true">
+            <span>1 💀</span><span>5 💀💀💀💀💀</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── LISTINGS GRID ── -->
+    <section id="listings" aria-label="Heritage stay listings" aria-live="polite" aria-atomic="false">
+      <div class="listings-grid" id="listings-grid">
+        <!-- Cards injected by app.js -->
+      </div>
+      <p class="empty-state" id="empty-state" hidden>
+        No haunted stays found — try loosening your filters.
+      </p>
+    </section>
+
+    <!-- ── STORY OF THE DAK ── -->
+    <section id="story" class="story-section" aria-labelledby="story-heading">
+      <div class="story-section__inner">
+        <h2 id="story-heading" class="story-section__title">The Story of the Dak</h2>
+
+        <p>Long before railways threaded the subcontinent, India was stitched together by a relay of rest houses built a day's march apart. The word <em>dak</em> means post or mail: these bungalows were the nodes of a living postal network, where runners and horsemen exchanged dispatches, travellers ate a plain meal and lay down on a rope cot, and the district collector made his seasonal rounds. By the 1850s, the British administration had raised hundreds of them — in the hills, in the plains, inside forest ranges, beside old trade routes.</p>
+
+        <p>The telegraph changed everything. By the 1870s, messages that once took days by runner arrived in seconds. The dak runner's job evaporated; the circuit stayed, but its urgency did not. The buildings became what they had always partly been: waypoints for officials, then government guest houses, then — through partition, independence, and neglect — forgotten infrastructure, their visitor registers going blank, their cane chairs gathering dust on deep verandahs.</p>
+
+        <p>Today, most travellers pass them without knowing what they are. A number of them are still standing and in use, allotted by state PWD offices and forest departments to officials and, occasionally, to the public willing to navigate the paperwork. Few booking platforms list them and few review sites rate them. They exist in a gap between the heritage hotel industry and the forest-lodge circuit, invisible to the online traveller.</p>
+
+        <p>Raat Ka Dak — Night Mail — is BookIndia Tourism's attempt to give these buildings a presence. Each of the 12 listings is a real place with a photograph credited below; Narkanda and Malerkotla are historic photographs, so confirm their present status locally. The folklore told on each card is verandah talk: atmospheric, oral, and explicitly <em>not</em> verified history. The coordinates are approximate. The enquiry goes to a human, not an algorithm. No payment, no data stored.</p>
+
+        <p>Some things are worth resurrecting.</p>
+      </div>
+    </section>
+
+    <!-- ── ENQUIRY FORM ── -->
+    <section id="enquiry" class="enquiry-section" aria-labelledby="enquiry-heading">
+      <div class="enquiry-section__inner">
+        <h2 id="enquiry-heading" class="enquiry-section__title">Make an Enquiry</h2>
+        <p class="enquiry-section__notice">
+          <strong>No payment. No data is stored.</strong>
+          Your details build a prefilled email or WhatsApp message that opens in your own app. Nothing is sent to any server.
+        </p>
+
+        <form id="enquiry-form" class="enquiry-form" novalidate aria-label="Enquiry form">
+          <div class="enquiry-form__row">
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-name">Your name <span aria-hidden="true">*</span></label>
+              <input type="text" id="enq-name" name="name" class="enquiry-form__input" autocomplete="name" required aria-required="true" placeholder="e.g. Priya Sharma">
+            </div>
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-phone">Phone / WhatsApp</label>
+              <input type="tel" id="enq-phone" name="phone" class="enquiry-form__input" autocomplete="tel" placeholder="+91 9876543210">
+            </div>
+          </div>
+
+          <div class="enquiry-form__row">
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="enq-email" name="email" class="enquiry-form__input" autocomplete="email" required aria-required="true" placeholder="priya@example.com">
+            </div>
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-listing">Listing of interest</label>
+              <select id="enq-listing" name="listing" class="enquiry-form__select">
+                <option value="">— choose a listing —</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="enquiry-form__row">
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-dates">Preferred dates</label>
+              <input type="text" id="enq-dates" name="dates" class="enquiry-form__input" placeholder="e.g. 15–18 March 2026">
+            </div>
+            <div class="enquiry-form__field">
+              <label class="enquiry-form__label" for="enq-guests">Number of guests</label>
+              <input type="number" id="enq-guests" name="guests" class="enquiry-form__input" min="1" max="20" placeholder="2">
+            </div>
+          </div>
+
+          <div class="enquiry-form__field enquiry-form__field--full">
+            <label class="enquiry-form__label" for="enq-note">Additional note</label>
+            <textarea id="enq-note" name="note" class="enquiry-form__textarea" rows="3" placeholder="Any questions or special requirements…"></textarea>
+          </div>
+
+          <div class="enquiry-form__actions">
+            <button type="submit" id="enq-email-btn" class="btn btn--primary" data-channel="email">
+              ✉ Send via Email
+            </button>
+            <button type="submit" id="enq-wa-btn" class="btn btn--secondary" data-channel="whatsapp">
+              💬 Send via WhatsApp
+            </button>
+          </div>
+          <p class="enquiry-form__small">Opens your email or WhatsApp with the message pre-filled. Nothing is transmitted to this site.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+
+      <div class="site-footer__credits">
+        <h2 class="site-footer__credits-title">Image Credits</h2>
+        <ul class="credits-list" id="credits-list" role="list">
+          <!-- Populated by app.js -->
+        </ul>
+      </div>
+
+      <p class="site-footer__folklore-note">
+        <em>Folklore note:</em> All stories on this site are oral tradition — told on the verandah, not verified history. They are storytelling, not factual claims.
+      </p>
+
+      <p class="site-footer__contact">
+        Enquiries: <a href="mailto:Support@bookindiatourism.com">Support@bookindiatourism.com</a>
+        &nbsp;·&nbsp; A BookIndia Tourism submission to <strong>Kiroween 2026</strong>, Resurrection category.
+      </p>
+
+      <p class="site-footer__copy">&copy; 2026 BookIndia Tourism. No rights reserved on the folklore; share it freely.</p>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MODAL (hidden until a card is clicked)
+  ═══════════════════════════════════════════════════════════ -->
+  <div
+    id="modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__box" tabindex="-1">
+      <button class="modal__close" id="modal-close" aria-label="Close listing detail">✕</button>
+
+      <div class="modal__header">
+        <div class="modal__img-wrap">
+          <img id="modal-img" src="" alt="" class="modal__img" loading="lazy">
+          <p class="modal__img-credit" id="modal-img-credit"></p>
+        </div>
+        <div class="modal__header-info">
+          <h2 class="modal__title" id="modal-title"></h2>
+          <p class="modal__meta" id="modal-meta"></p>
+          <p class="modal__era" id="modal-era"></p>
+          <p class="modal__fear" id="modal-fear" aria-label="Fear level"></p>
+        </div>
+      </div>
+
+      <div class="modal__body">
+        <div class="modal__tips" id="modal-tips"></div>
+
+        <div class="modal__map">
+          <a id="modal-map-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--ghost">
+            🗺 View on Google Maps
+          </a>
+          <span class="modal__coords-note">(coordinates are approximate)</span>
+        </div>
+
+        <div class="modal__lantern">
+          <button
+            class="btn btn--lantern"
+            id="modal-lantern-btn"
+            aria-pressed="false"
+          >🪔 Light the lantern</button>
+          <div class="modal__folklore" id="modal-folklore" hidden>
+            <p class="modal__folklore-label">Folklore — told on the verandah, not verified history</p>
+            <p class="modal__folklore-text" id="modal-folklore-text"></p>
+          </div>
+        </div>
+
+        <div class="modal__enquiry" id="modal-enquiry">
+          <!-- Enquiry buttons injected by app.js -->
+        </div>
+
+        <p class="modal__booking-note" id="modal-booking-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "a11y-check",
+  "description": "Re-checks accessibility requirements whenever css/styles.css or index.html is edited, covering contrast ratios, focus states, and prefers-reduced-motion.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["css/styles.css", "index.html"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file in the Raat Ka Dak project (css/styles.css or index.html) has just been edited. Review the current state of both files and check the following accessibility requirements from .kiro/specs/raat-ka-dak/requirements.md (REQ-5, REQ-6):\n\n1. CONTRAST — Body text colour (#efe3c8, parchment) against the background (#2a0a10, deep maroon): confirm the contrast ratio is ≥ 4.5:1 (WCAG 2.1 AA). Gold accent (#d4a64a) used for large text or UI chrome: confirm ≥ 3:1 against its background. Report the computed ratio and pass/fail for each pair that has changed.\n\n2. FOCUS STATES — Every interactive element (a, button, input, select, [tabindex]) must have a visible :focus-visible style with an outline of at least 2 px. Check that no rule sets outline: none or outline: 0 without providing an equivalent replacement. List any elements that may have lost their focus indicator.\n\n3. PREFERS-REDUCED-MOTION — Every @keyframes block and every CSS transition must be suppressed or removed inside a @media (prefers-reduced-motion: reduce) block. Check that the fog animation, any flicker animations, and fade-in transitions are all covered. Report any animation or transition that is not gated.\n\n4. ARIA ATTRIBUTES — In index.html, confirm: the modal div has role=\"dialog\" and aria-modal=\"true\"; the lantern toggle button has aria-pressed; the fear-level slider has aria-label, aria-valuemin, aria-valuemax, aria-valuenow; all img elements have alt attributes; decorative images use alt=\"\".\n\n5. SKIP LINK — Confirm a skip-to-main-content link exists as the first focusable element in index.html and that its href targets the main landmark.\n\n6. NO EXTERNAL FONTS — Confirm no Google Fonts or other external font requests exist in index.html or styles.css. The project uses a system serif stack (Georgia, 'Times New Roman', serif) exclusively.\n\n7. FOLKLORE LABEL — Confirm that whenever the folklore text is revealed by the 'Light the lantern' toggle, it is prefixed or labelled 'Folklore — told on the verandah, not verified history'.\n\nFor each issue found, state the file, the line or selector involved, the rule it breaks, and a concrete fix. If everything passes, respond with: 'Accessibility check passed — no issues found.'"
+  }
+}
