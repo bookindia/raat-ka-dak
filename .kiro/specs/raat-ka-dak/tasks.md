@@ -39,3 +39,26 @@ Each task references the requirement(s) it satisfies. Complete in order; later t
 
 - [ ] **TASK-12 · Accessibility audit & README** _(REQ-6, REQ-7)_  
   Run axe-core or Lighthouse against the built site (can use `npx serve . && npx axe http://localhost:3000`); fix any critical/serious violations. Write `README.md`: project summary, hackathon context, local preview instructions (`npx serve .`), image license table, and contact information. The footer lists image credits for all 12 photos and carries a disclaimer about folklore.
+
+---
+
+## Verification
+
+_Appended 2026-12-03 by running the a11y-check and validate-listings hooks manually._
+
+| Requirement | Satisfied by | Notes |
+|---|---|---|
+| **REQ-1 · Curated Listings Data** | `data/listings.json` (12 objects) + `tests/listings.test.js` P1–P12 | All 12 schema tests pass: unique IDs, all required fields, correct types, fear levels 1–5, lat/lng in India bounding box, google_maps_url prefix, image.license values, era as non-empty string, ≥ 6 states, no duplicate coordinates. |
+| **REQ-2 · Filtering** | `js/app.js` — `initFilters()`, `filterListings()`, `writeFiltersToHash()`, `readFiltersFromHash()` | State and type dropdowns populated from data; fear-level range slider (1–5); re-render on change via `applyFilters()`; empty-state message; filter state persisted in URL hash. |
+| **REQ-3 · Listing Detail Modal** | `js/app.js` — `openModal()`, `closeModal()`, `trapFocus()`, `initModal()` | Modal displays all required fields including era, travel tips, map link with "(coordinates are approximate)" note, lantern toggle, enquiry buttons. Closeable via close button, Escape, and backdrop click. Focus trap implemented; focus returns to triggering card on close. `role="dialog"`, `aria-modal="true"`, `aria-labelledby="modal-title"`. |
+| **REQ-4 · Enquiry (No Server)** | `js/app.js` — `buildEnquiryLinks()`, `initEnquiryForm()` | Email button generates `mailto:Support@bookindiatourism.com` with prefilled subject/body. WhatsApp button generates `https://wa.me/` link. Enquiry form (name, phone, email, dates, guests, listing, note) builds prefilled mailto/wa.me on submit. "No payment. No data is stored." notice visible. No server endpoint. `rel="noopener noreferrer"` on both links. |
+| **REQ-5 · Spooky UI & Theme** | `css/styles.css` + `js/app.js` — `initCursorLantern()` | Palette: `--color-bg: #2a0a10`, `--color-accent: #d4a64a`, `--color-text: #efe3c8`. System serif stack; no external font requests. Fog `@keyframes fog-drift` on hero. Cursor lantern via `radial-gradient` on `#lantern-overlay`, gated on `(hover: none)`. All motion gated by `prefers-reduced-motion`. Skull icons are Unicode (`💀`). |
+| **REQ-6 · Accessibility** | `css/styles.css` + `index.html` + `js/app.js` | All interactive elements keyboard-reachable. `:focus-visible` outline 2 px `--color-accent` on all focusables; no `outline:none` suppressors. All `<img>` tags carry `alt`. Contrast verified: body text ≥ 14.35:1, gold accent ≥ 7.27:1, muted text ≥ 4.56:1 on all backgrounds (WCAG AA; `--color-muted` corrected from `#9e8060` to `#a08262`). Fear slider exposes `aria-label`, `aria-valuemin`, `aria-valuemax`, `aria-valuenow`. Lantern toggle carries `aria-pressed`. 25/25 programmatic a11y checks pass. |
+| **REQ-7 · Responsive & Mobile** | `css/styles.css` responsive breakpoints + `js/app.js` `initCursorLantern()` | Cards: 1 column ≤ 480 px, 2-column auto-fill at 481–768 px, 3+ columns above 768 px (`minmax(300px,1fr)`). Filter bar stacks at ≤ 480 px. Buttons/cards `min-height: 44px`. Lantern effect disabled via `(hover: none)` guard. No `overflow-x` sources; `overflow-x: hidden` on body. |
+| **REQ-8 · Story of the Dak Section** | `index.html` — `<section id="story">` | Section exists with `id="story"` and `aria-labelledby="story-heading"`. Heading "The Story of the Dak". Content covers telegraph-era origin, colonial use, post-independence neglect, BookIndia's discoverability mission (~370 words, within 150–400 word range). Reachable from nav via `<a href="#story">`. No external images; all decoration via CSS. |
+
+### Gaps and honest notes
+
+- **REQ-7 touch-target audit**: CSS `min-height: 44 px` is set on `.btn` and filter controls, but card action buttons use `font-size: 0.8rem` with reduced padding (`0.4em 0.9em`). The `min-height: 44px` override on `.listing-card__actions .btn` preserves the minimum, but actual rendered hit areas should be verified visually on a device.
+- **REQ-6 automated Lighthouse/axe run**: TASK-12 (axe-core/Lighthouse audit) is marked incomplete; no browser-rendered automated check has been run. The 25-point programmatic audit above covers the static markup and CSS. A full Playwright + axe-core run against a served instance is the recommended next step.
+- **TASK-12** remains open (see above).

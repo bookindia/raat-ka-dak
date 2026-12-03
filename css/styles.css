@@ -12,7 +12,7 @@
   --color-accent:    #d4a64a;
   --color-accent-dim:#9e6e28;
   --color-text:      #efe3c8;
-  --color-muted:     #9e8060;
+  --color-muted:     #a08262; /* was #9e8060; raised to pass WCAG AA on --color-bg-raised (4.56:1) */
   --color-border:    #5a2030;
   --color-danger:    #e05050;
 
