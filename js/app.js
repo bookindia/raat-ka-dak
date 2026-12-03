@@ -173,12 +173,13 @@ function renderCard(listing) {
     <div class="listing-card__img-wrap">
       <img
         class="listing-card__img"
-        src="${escHtml(listing.image.file)}"
-        alt="${escHtml(listing.image.alt)}"
+        src="${escHtml((listing.render3d || listing.image).file)}"
+        alt="${escHtml((listing.render3d || listing.image).alt)}"
         loading="lazy"
         width="400"
         height="300"
       >
+      ${listing.render3d ? '<span class="listing-card__3d-badge">3D</span>' : ''}
       <span class="listing-card__type-badge">${escHtml(TYPE_LABELS[listing.type] || listing.type)}</span>
     </div>
     <div class="listing-card__body">
@@ -241,11 +242,24 @@ function openModal(listing) {
 
   // ── Populate header ──
   const img = document.getElementById('modal-img');
-  img.src = listing.image.file;
-  img.alt = listing.image.alt;
-
   const creditEl = document.getElementById('modal-img-credit');
-  creditEl.innerHTML = `Photo: ${escHtml(listing.image.credit)} · <a href="${escHtml(listing.image.source_url)}" target="_blank" rel="noopener noreferrer">${escHtml(listing.image.license_detail)}</a>`;
+  const photoCredit = `Photo: ${escHtml(listing.image.credit)} · <a href="${escHtml(listing.image.source_url)}" target="_blank" rel="noopener noreferrer">${escHtml(listing.image.license_detail)}</a>`;
+  const toggle = document.getElementById('modal-view-toggle');
+  const showView = view => {
+    const use3d = view === '3d' && listing.render3d;
+    const src = use3d ? listing.render3d : listing.image;
+    img.src = src.file;
+    img.alt = src.alt;
+    creditEl.innerHTML = use3d ? `3D night render based on the real photo. ${photoCredit}` : photoCredit;
+    if (toggle) {
+      toggle.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === (use3d ? '3d' : 'photo'))));
+    }
+  };
+  if (toggle) {
+    toggle.hidden = !listing.render3d;
+    toggle.querySelectorAll('button').forEach(b => { b.onclick = e => { e.stopPropagation(); showView(b.dataset.view); }; });
+  }
+  showView('3d');
 
   document.getElementById('modal-title').textContent = listing.name;
   document.getElementById('modal-meta').textContent  = `${listing.state} · ${listing.town}`;

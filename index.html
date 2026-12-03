@@ -110,7 +110,7 @@
 
         <p>Today, most travellers pass them without knowing what they are. A number of them are still standing and in use, allotted by state PWD offices and forest departments to officials and, occasionally, to the public willing to navigate the paperwork. Few booking platforms list them and few review sites rate them. They exist in a gap between the heritage hotel industry and the forest-lodge circuit, invisible to the online traveller.</p>
 
-        <p>Raat Ka Dak — Night Mail — is BookIndia Tourism's attempt to give these buildings a presence. Each of the 12 listings is a real place with a photograph credited below; Narkanda and Malerkotla are historic photographs, so confirm their present status locally. The folklore told on each card is verandah talk: atmospheric, oral, and explicitly <em>not</em> verified history. The coordinates are approximate. The enquiry goes to a human, not an algorithm. No payment, no data stored.</p>
+        <p>Raat Ka Dak — Night Mail — is BookIndia Tourism's attempt to give these buildings a presence. Each of the 12 listings is a real place with a photograph credited below and a night-time 3D render built from that photo; Narkanda and Malerkotla are historic photographs, so confirm their present status locally. The folklore told on each card is verandah talk: atmospheric, oral, and explicitly <em>not</em> verified history. The coordinates are approximate. The enquiry goes to a human, not an algorithm. No payment, no data stored.</p>
 
         <p>Some things are worth resurrecting.</p>
       </div>
@@ -225,6 +225,10 @@
       <div class="modal__header">
         <div class="modal__img-wrap">
           <img id="modal-img" src="" alt="" class="modal__img" loading="lazy">
+          <div class="modal__view-toggle" id="modal-view-toggle" role="group" aria-label="Image view">
+            <button type="button" data-view="3d" aria-pressed="true">3D Render</button>
+            <button type="button" data-view="photo" aria-pressed="false">Real Photo</button>
+          </div>
           <p class="modal__img-credit" id="modal-img-credit"></p>
         </div>
         <div class="modal__header-info">

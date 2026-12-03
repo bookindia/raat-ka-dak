@@ -1015,3 +1015,11 @@ ul {
     display: none;
   }
 }
+
+/* 3D render badge + modal view toggle */
+.listing-card__img-wrap { position: relative; }
+.listing-card__3d-badge { position: absolute; top: 8px; right: 8px; background: rgba(212,165,72,.92); color: #1a0508; font-weight: 700; font-size: .75rem; letter-spacing: .08em; padding: 3px 8px; border-radius: 4px; }
+.modal__view-toggle { display: flex; gap: 8px; margin: 10px 0 4px; }
+.modal__view-toggle[hidden] { display: none; }
+.modal__view-toggle button { flex: 1; padding: 8px 10px; border: 1px solid #d4a548; background: transparent; color: #d4a548; border-radius: 6px; font: inherit; cursor: pointer; }
+.modal__view-toggle button[aria-pressed="true"] { background: #d4a548; color: #1a0508; font-weight: 700; }

@@ -20,7 +20,11 @@
       "license_detail": "CC BY 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Aritar_Dak_Bungalow_at_Aritar,_East_Sikkim_01.jpg"
     },
-    "booking_note": "Government rest houses in Sikkim are normally allotted by the Roads and Bridges / Tourism departments; enquire through BookIndia."
+    "booking_note": "Government rest houses in Sikkim are normally allotted by the Roads and Bridges / Tourism departments; enquire through BookIndia.",
+    "render3d": {
+      "file": "assets/img/aritar_3d.jpg",
+      "alt": "Night-time 3D render of Aritar Dak Bungalow, based on the credited photo"
+    }
   },
   {
     "id": "rinchenpong",
@@ -43,7 +47,11 @@
       "license_detail": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Rinchenpong_Dak_Bungalow_01.jpg"
     },
-    "booking_note": "Availability is controlled locally; BookIndia can ask the district office on your behalf."
+    "booking_note": "Availability is controlled locally; BookIndia can ask the district office on your behalf.",
+    "render3d": {
+      "file": "assets/img/rinchenpong_3d.jpg",
+      "alt": "Night-time 3D render of Rinchenpong Dak Bungalow, based on the credited photo"
+    }
   },
   {
     "id": "narkanda",
@@ -66,7 +74,11 @@
       "license_detail": "No restrictions",
       "source_url": "https://commons.wikimedia.org/wiki/File:Dak_Bungalow_of_Narkanda_Village_of_Shimla_District_in_Indian_State_of_Himachal_Pradesh_in_1868_.jpg"
     },
-    "booking_note": "Himachal PWD and HPTDC rest houses are booked through their offices; BookIndia can coordinate the enquiry."
+    "booking_note": "Himachal PWD and HPTDC rest houses are booked through their offices; BookIndia can coordinate the enquiry.",
+    "render3d": {
+      "file": "assets/img/narkanda_3d.jpg",
+      "alt": "Night-time 3D render of Narkanda Dak Bungalow, based on the credited photo"
+    }
   },
   {
     "id": "malerkotla",
@@ -89,7 +101,11 @@
       "license_detail": "Public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_Dak_Bungalow_(adjoining_railway_station),_Malerkotla,_Malerkotla_State,_published_in_%27Indian_States,_A_Biographical,_Historical,_and_Administrative_Survey%27_(1922)_(cropped).jpg"
     },
-    "booking_note": "Status of this building should be confirmed locally before travel; BookIndia will verify for you."
+    "booking_note": "Status of this building should be confirmed locally before travel; BookIndia will verify for you.",
+    "render3d": {
+      "file": "assets/img/malerkotla_3d.jpg",
+      "alt": "Night-time 3D render of Malerkotla Railway Dak Bungalow, based on the credited photo"
+    }
   },
   {
     "id": "coochbehar",
@@ -112,7 +128,11 @@
       "license_detail": "CC BY 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Government_Circuit_House,_Naranarayan_Road,_Coochbehar_Town,_West_Bengal,_India_01.jpg"
     },
-    "booking_note": "Circuit houses are allotted through the district administration; BookIndia can route your enquiry."
+    "booking_note": "Circuit houses are allotted through the district administration; BookIndia can route your enquiry.",
+    "render3d": {
+      "file": "assets/img/coochbehar_3d.jpg",
+      "alt": "Night-time 3D render of Cooch Behar Government Circuit House, based on the credited photo"
+    }
   },
   {
     "id": "sanchi",
@@ -135,7 +155,11 @@
       "license_detail": "CC BY 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Entrance_-_Circuit_House_-_Sanchi_-_2013-02-21_4243.JPG"
     },
-    "booking_note": "MP circuit houses are normally booked through the collectorate; BookIndia will ask for you."
+    "booking_note": "MP circuit houses are normally booked through the collectorate; BookIndia will ask for you.",
+    "render3d": {
+      "file": "assets/img/sanchi_3d.jpg",
+      "alt": "Night-time 3D render of Sanchi Circuit House, based on the credited photo"
+    }
   },
   {
     "id": "gorumara",
@@ -158,7 +182,11 @@
       "license_detail": "CC BY-SA 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Gorumara_Forest_Rest_House_Arnab_Dutta.JPG"
     },
-    "booking_note": "Forest lodges need prior permission from the forest division; BookIndia can pre-check availability."
+    "booking_note": "Forest lodges need prior permission from the forest division; BookIndia can pre-check availability.",
+    "render3d": {
+      "file": "assets/img/gorumara_3d.jpg",
+      "alt": "Night-time 3D render of Gorumara Forest Rest House, based on the credited photo"
+    }
   },
   {
     "id": "kasauli",
@@ -181,7 +209,11 @@
       "license_detail": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Government_circuit_house,_Kasauli,India.jpg"
     },
-    "booking_note": "Circuit house allotment is via the district office; BookIndia can raise the enquiry."
+    "booking_note": "Circuit house allotment is via the district office; BookIndia can raise the enquiry.",
+    "render3d": {
+      "file": "assets/img/kasauli_3d.jpg",
+      "alt": "Night-time 3D render of Kasauli Government Circuit House, based on the credited photo"
+    }
   },
   {
     "id": "jhirna",
@@ -204,7 +236,11 @@
       "license_detail": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Jhirna_forest_rest_house,_built_in_1908,_Corbett_TR,_AJTJ.jpg"
     },
-    "booking_note": "Forest rest houses at Corbett are booked online by the park; BookIndia can guide the process."
+    "booking_note": "Forest rest houses at Corbett are booked online by the park; BookIndia can guide the process.",
+    "render3d": {
+      "file": "assets/img/jhirna_3d.jpg",
+      "alt": "Night-time 3D render of Jhirna Forest Rest House, based on the credited photo"
+    }
   },
   {
     "id": "jiridamali",
@@ -227,7 +263,11 @@
       "license_detail": "CC BY 3.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Forest_Rest_House_Office_-_Jiridamali_-_Dhenkanal_2018-01-25_9155.JPG"
     },
-    "booking_note": "Odisha forest rest houses are allotted by the divisional forest office; BookIndia can enquire."
+    "booking_note": "Odisha forest rest houses are allotted by the divisional forest office; BookIndia can enquire.",
+    "render3d": {
+      "file": "assets/img/jiridamali_3d.jpg",
+      "alt": "Night-time 3D render of Jiridamali Forest Rest House, based on the credited photo"
+    }
   },
   {
     "id": "dodital",
@@ -250,7 +290,11 @@
       "license_detail": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Forest_rest_house_at_Dodital_Uttarakhand_India_DSCN4906.jpg"
     },
-    "booking_note": "Trek-route lodges need advance clearance from the forest department; BookIndia can coordinate it."
+    "booking_note": "Trek-route lodges need advance clearance from the forest department; BookIndia can coordinate it.",
+    "render3d": {
+      "file": "assets/img/dodital_3d.jpg",
+      "alt": "Night-time 3D render of Dodital Forest Rest House, based on the credited photo"
+    }
   },
   {
     "id": "theppakadu",
@@ -273,6 +317,10 @@
       "license_detail": "CC BY-SA 4.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Log_House_Theppakadu_Mudumalai_Sep22_A7C_02935.jpg"
     },
-    "booking_note": "TN forest lodges are allotted by the forest department; BookIndia can raise the enquiry."
+    "booking_note": "TN forest lodges are allotted by the forest department; BookIndia can raise the enquiry.",
+    "render3d": {
+      "file": "assets/img/theppakadu_3d.jpg",
+      "alt": "Night-time 3D render of Theppakadu Log House, based on the credited photo"
+    }
   }
 ]
